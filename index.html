@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<link rel="stylesheet" href="style.css">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Atendimento Clínica</title>
+
+</head>
+
+<body>
+    <h1> Hospital Unigui - Fila de atendimento </h1>
+
+    <div id="relogio">00:00:00</div>
+
+    <div>
+        <h2>Solicitar Senha</h2>
+        <select id="tipo">
+            <option value="preferencial">Preferencial</option>
+            <option value="normal">Normal</option>
+        </select>
+        <button onclick="solicitar()">Solicitar</button>
+        <p id="senha"></p>
+    </div>
+
+    <div>
+        <h2>Fila</h2>
+        <div>Preferenciais: <ul id="pref"></ul>
+        </div>
+        <div>Normais: <ul id="norm"></ul>
+        </div>
+        <button onclick="atender()">Atender Próximo</button>
+        <p id="status"></p>
+    </div>
+
+    <div>
+        <h2>Últimas Senhas</h2>
+        <ul id="ultimas"></ul>
+    </div>
+
+    <div>
+        <h2>TMA</h2>
+        <p id="tma">0 min</p>
+    </div>
+
+    <div>
+        <h2>Agendamento Virtual</h2>
+        <input id="nome" placeholder="Nome">
+        <input id="data" type="date">
+        <input id="hora" type="time">
+        <button onclick="agendar()">Agendar</button>
+        <p id="agend"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
